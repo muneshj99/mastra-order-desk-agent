@@ -1,0 +1,29 @@
+{
+  "name": "mastra-order-desk-agent",
+  "version": "1.0.0",
+  "description": "A B2B order-desk agent on Mastra: permission-scoped tools, identity from the server, guardrail tests and evals.",
+  "scripts": {
+    "dev": "mastra dev --dir src/mastra",
+    "test": "tsx --test test/*.test.ts",
+    "chat": "tsx --env-file=.env scripts/chat.ts",
+    "eval": "tsx --env-file=.env evals/run.ts",
+    "build": "mastra build --dir src/mastra"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@mastra/core": "^1.89.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "ai": "^7.1.5",
+    "mastra": "^1.43.0",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  },
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  }
+}
